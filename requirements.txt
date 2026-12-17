@@ -1,0 +1,9 @@
+
+pygame
+pyttsx3
+edge-tts
+wikipedia
+SpeechRecognition
+python-dotenv
+google-genai
+PyAudio
